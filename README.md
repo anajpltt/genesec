@@ -1,7 +1,7 @@
 # GeneSec
 
 Identifica, em leituras FASTQ de plantas, algas ou fungos, genes do metabolismo
-secundário e indica quais têm potencial farmacológico.
+secundário e indica quais têm potencial farmacológico. Indicado para leituras realizadas em Ion Torrent.
 
 ## Instalação
 
