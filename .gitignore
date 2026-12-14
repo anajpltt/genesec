@@ -1,0 +1,12 @@
+# Baixado automaticamente no primeiro uso (cerca de 110 MB)
+/banco/
+# Resultados e dados das análises
+/resultados/
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+!/exemplos/*.fastq.gz
+# Arquivos temporários
+__pycache__/
+~$*
