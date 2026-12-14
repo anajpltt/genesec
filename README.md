@@ -20,8 +20,7 @@ de `exemplos/` (são leituras simuladas, não dados reais).
 Pelo terminal:
 
 ```
-py genesec.py amostra.fastq --organismo planta
-py genesec.py --atualizar-banco
+python genesec.py
 ```
 
 É preciso ter internet para consultar o ChEMBL. Não é preciso WSL nem Docker. Só os nomes
